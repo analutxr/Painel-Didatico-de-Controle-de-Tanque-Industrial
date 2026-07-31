@@ -1,0 +1,16 @@
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\PainelTanqueIndustrial\PainelTanqueIndustrial\bin\Debug\PainelTanqueIndustrial.exe.config
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\PainelTanqueIndustrial\PainelTanqueIndustrial\bin\Debug\PainelTanqueIndustrial.exe
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\PainelTanqueIndustrial\PainelTanqueIndustrial\bin\Debug\PainelTanqueIndustrial.pdb
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\PainelTanqueIndustrial\PainelTanqueIndustrial\obj\Debug\PainelTanqueIndustrial.csprojResolveAssemblyReference.cache
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\PainelTanqueIndustrial\PainelTanqueIndustrial\obj\Debug\PainelTanqueIndustrial.MainForm.resources
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\PainelTanqueIndustrial\PainelTanqueIndustrial\obj\Debug\PainelTanqueIndustrial.csproj.GenerateResource.Cache
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\PainelTanqueIndustrial\PainelTanqueIndustrial\obj\Debug\PainelTanqueIndustrial.exe
+C:\Users\Aluno_IOT\Documents\SharpDevelop Projects\PainelTanqueIndustrial\PainelTanqueIndustrial\obj\Debug\PainelTanqueIndustrial.pdb
+C:\Projetos SharpDevelop\PainelTanqueIndustrial\PainelTanqueIndustrial\bin\Debug\PainelTanqueIndustrial.exe.config
+C:\Projetos SharpDevelop\PainelTanqueIndustrial\PainelTanqueIndustrial\bin\Debug\PainelTanqueIndustrial.exe
+C:\Projetos SharpDevelop\PainelTanqueIndustrial\PainelTanqueIndustrial\bin\Debug\PainelTanqueIndustrial.pdb
+C:\Projetos SharpDevelop\PainelTanqueIndustrial\PainelTanqueIndustrial\obj\Debug\PainelTanqueIndustrial.csprojResolveAssemblyReference.cache
+C:\Projetos SharpDevelop\PainelTanqueIndustrial\PainelTanqueIndustrial\obj\Debug\PainelTanqueIndustrial.MainForm.resources
+C:\Projetos SharpDevelop\PainelTanqueIndustrial\PainelTanqueIndustrial\obj\Debug\PainelTanqueIndustrial.csproj.GenerateResource.Cache
+C:\Projetos SharpDevelop\PainelTanqueIndustrial\PainelTanqueIndustrial\obj\Debug\PainelTanqueIndustrial.exe
+C:\Projetos SharpDevelop\PainelTanqueIndustrial\PainelTanqueIndustrial\obj\Debug\PainelTanqueIndustrial.pdb
